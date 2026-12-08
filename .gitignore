@@ -1,0 +1,7 @@
+.env
+*.env
+.hidden
+.package
+__pycache__/
+*.py[cod]
+*$py.class
